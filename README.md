@@ -74,7 +74,8 @@ set_property -dict {PACKAGE_PIN G1 IOSTANDARD LVCMOS33} [get_ports {y}]
 ```
 # FPGA Implementation Output
 
-![4x1 mux](https://github.com/user-attachments/assets/26aa6934-474e-43f7-9b2b-49d4d11f18fe)
+<img width="1200" height="1600" alt="WhatsApp Image 2026-07-31 at 1 50 30 PM" src="https://github.com/user-attachments/assets/69734862-95d8-4d9f-a8bd-e4e835c26a6b" />
+
 
 # Conclusion
 The 4:1 multiplexer was successfully designed,synthesized, and implemented (bitstream generated) in the Spartan-7 FPGA. The output matches the expected truth table.
